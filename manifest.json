@@ -1,0 +1,10 @@
+{
+  "id": "freegraph",
+  "name": "FreeGraph",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Apple Freeform-style infinite handwriting canvas for iPad & desktop with live ## heading and # sub-node graph generation, click-to-navigate back to handwritten areas, and native Obsidian Graph sync.",
+  "author": "FreeGraph",
+  "authorUrl": "https://github.com/assassino3690-ops/obsidian-freegraph",
+  "isDesktopOnly": false
+}
